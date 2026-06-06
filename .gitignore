@@ -1,0 +1,15 @@
+venv/
+.venv/
+
+__pycache__/
+
+logs/
+
+cache/frames/
+
+dataset/
+
+*.mp4
+*.pth
+*.pt
+*.ckpt

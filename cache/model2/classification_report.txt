@@ -1,0 +1,22 @@
+                precision    recall  f1-score   support
+
+    distracted     0.9000    0.8438    0.8710        32
+     drink_eat     0.9375    0.9677    0.9524        31
+        normal     0.8857    0.9688    0.9254        32
+         sleep     0.9697    1.0000    0.9846        32
+use_smartphone     0.9310    0.8438    0.8852        32
+
+      accuracy                         0.9245       159
+     macro avg     0.9248    0.9248    0.9237       159
+  weighted avg     0.9247    0.9245    0.9235       159
+
+--- Aggregate Metrics ---
+Accuracy          : 0.9245
+Balanced Accuracy : 0.9248
+Macro F1          : 0.9237
+Weighted F1       : 0.9235
+Macro Precision   : 0.9248
+Macro Recall      : 0.9248
+Cohen's Kappa     : 0.9057
+MCC               : 0.9062
+Inference ms/sample: 125.3623
